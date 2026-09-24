@@ -4,13 +4,8 @@ Words whose path across a QWERTY keyboard never crosses itself.
 
 On June 30, 2026, [Adam Aaronson](https://x.com/aaaronson) observed that
 **REDACTING** is the longest English word that doesn't intersect itself on a
-QWERTY keyboard. This repo is the machinery behind two blog posts:
-
-- [jason.ml/redacting](https://jason.ml/redacting) — an essay written
-  *entirely* in words that pass the rule (with a live keyboard you can test
-  words on)
-- [jason.ml/cutting-room](https://jason.ml/cutting-room) — notes on what
-  survives and what dies, written with no rule at all
+QWERTY keyboard. This repo is the machinery for exploring that rule: a checker
+(Python and JavaScript), the full survivor list, and a live keyboard.
 
 ## The game
 
